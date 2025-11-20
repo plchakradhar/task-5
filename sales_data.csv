@@ -1,0 +1,11 @@
+Date,Product,Category,Region,Sales
+2024-01-01,Shirt,Clothing,North,200
+2024-01-01,Laptop,Electronics,South,600
+2024-01-02,Mobile,Electronics,East,450
+2024-01-02,Shoes,Clothing,West,300
+2024-01-03,Headphones,Electronics,North,150
+2024-01-03,Jeans,Clothing,South,400
+2024-01-04,Watch,Accessories,East,350
+2024-01-04,Bag,Accessories,West,250
+2024-01-05,Tablet,Electronics,North,800
+2024-01-05,T-shirt,Clothing,South,220
